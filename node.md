@@ -1,0 +1,2 @@
+* to create new node we need id number (int) and tuple of the node location (x,y,z)
+* every node has dict to represent the nodes we can reach from the current node with 1 edge, and all the nodes who can reach us with 1 edge. the key is always the other node id and the value is the weight of the edge.
